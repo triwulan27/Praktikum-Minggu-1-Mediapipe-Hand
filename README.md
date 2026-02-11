@@ -1,0 +1,1 @@
+# Praktikum-Minggu-1-Mediapipe-Hand
